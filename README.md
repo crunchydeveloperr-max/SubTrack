@@ -1,2 +1,0 @@
-# SubTrack
-SubTrack application iOS
